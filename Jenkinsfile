@@ -1,9 +1,9 @@
 
 node {
     stage('Compile') {
-        sh 'javac Sample.java'
+        sh 'javac /projects/challenge/local/Sample.java'
     }
     stage('Run') {
-        sh 'java Sample'
+        sh 'java /projects/challenge/local/ Sample'
     }
 }
